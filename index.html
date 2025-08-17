@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DIU Library Membership</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar with Email -->
+  <div class="bg-primary text-white text-end py-1 px-3 small">
+    📧 librarian@daffodilvarsity.edu.bd
+  </div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/logo.jpg" alt="Logo" height="40" class="me-2">
+      <span class="fw-bold">Daffodil University Library</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link fw-bold active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="#">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="#">Visitor Comments</a>
+        </li>
+
+        <!-- Resource Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-bold dropdown-toggle" href="#" id="resourceDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Resource
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="resourceDropdown">
+            <li><a class="dropdown-item fw-bold" href="#">Books</a></li>
+            <li><a class="dropdown-item fw-bold" href="#">Journals</a></li>
+            <li><a class="dropdown-item fw-bold" href="#">E-Resources</a></li>
+            <li><a class="dropdown-item fw-bold" href="#">Digital Library</a></li>
+          </ul>
+        </li>
+
+        <!-- Services Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link fw-bold dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Services
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+            <li><a class="dropdown-item fw-bold" href="#">Borrowing</a></li>
+            <li><a class="dropdown-item fw-bold" href="#">Membership</a></li>
+            <li><a class="dropdown-item fw-bold" href="#">Research Help</a></li>
+            <li><a class="dropdown-item fw-bold" href="#">Ask a Librarian</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="register.html">Register</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Carousel only -->
+<div id="libraryCarousel" class="carousel slide mt-3"
+     data-bs-ride="carousel"
+     data-bs-interval="3000"
+     data-bs-pause="false">
+
+     <!-- Static overlay content on top of carousel -->
+<div class="carousel-caption-overlay">
+  <h1 class="display-4 fw-bold">Welcome to DIU Library</h1>
+  <p class="lead">Join our library to explore thousands of books, journals, and research resources.</p>
+  <a href="register.html" class="btn btn-primary mt-3">Register Now</a>
+</div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/slide1.webp" class="d-block w-100" alt="Slide 1">
+      </div>
+      <div class="carousel-item">
+        <img src="images/slide2.jpeg" class="d-block w-100" alt="Slide 2">
+      </div>
+      <div class="carousel-item">
+        <img src="images/slide3.jpg" class="d-block w-100" alt="Slide 3">
+      </div>
+    </div>
+    <!-- Control buttons if you want -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#libraryCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#libraryCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Library Timing Section -->
+  <div class="library-timing">
+    <h5>The Library is Open</h5>
+    <p>Sat to Thursday: 08.00 AM to 08.00 PM</p>
+    <p>Friday: 08.00 AM to 04.00 PM</p>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

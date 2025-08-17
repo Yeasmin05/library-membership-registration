@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/register-style.css">
+</head>
+<body>
+  <div class="container">
+    <img src="images/logo.jpg" alt="DIU Logo" class="logo">
+
+    <div class="form-box">
+      <h2 class="text-center text-info">Registration</h2>
+
+<form id="registrationForm" action="registration-success.html" method="get" novalidate>
+        <p>Enter your personal details below:</p>
+
+        <input type="text" name="your_name" placeholder="Name" autocomplete="off" required>
+        <input type="email" name="email" placeholder="Email" autocomplete="off" required>
+
+        <select name="member_type" required>
+          <option selected disabled value="">Please select member type</option>
+          <option>Concern member</option>
+          <option>Guest</option>
+        </select>
+
+        <select name="institution" required>
+          <option selected disabled value="">Please select ...</option>
+          <option>Daffodil International Academy (DIA)</option>
+          <option>Daffodil Computers Ltd. (DCL)</option>
+          <option>Daffodil Software Ltd. (DSL)</option>
+          <option>DIPTI</option>
+          <option>DIIT</option>
+          <option>Skill Jobs</option>
+          <option>Asian Institute of Business and Technology</option>
+        </select>
+
+        <p>Enter your account details below:</p>
+
+        <input type="text" name="username" placeholder="Username" autocomplete="off" required>
+<input type="password" name="password" placeholder="Your Password" required
+       pattern='(?=.*[A-Z])(?=.*[^A-Za-z0-9]).{6,}'
+       title="Password must be at least 6 characters, include 1 uppercase letter and 1 special character.">
+        <input type="password" name="confirm_password" placeholder="Re-type Your Password" required>
+
+        <p>Upload Your Picture</p>
+        <div class="file-upload-box">
+          <label for="photo" class="custom-file-upload">Choose File</label>
+          <input type="file" name="photo" id="photo" accept="image/*" required>
+          <span id="filename" style="margin-left: 10px; font-size: 14px;">No file chosen</span>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+
+      <a href="index.html" class="back-home">← Back to Home</a>
+
+      <div class="links">
+        <a href="#">Back to Login</a>
+        <a href="#">Login Tutorial</a>
+        <a href="#">Registration Tutorials</a>
+      </div>
+    </div>
+
+    <p class="footer-text">2025 © e-library, DIU.</p>
+  </div>
+
+  <!-- ✅ JS to show filename -->
+  <script>
+    const photoInput = document.getElementById('photo');
+    const filenameDisplay = document.getElementById('filename');
+
+    photoInput.addEventListener('change', function () {
+      if (this.files.length > 0) {
+        filenameDisplay.textContent = this.files[0].name;
+      } else {
+        filenameDisplay.textContent = "No file chosen";
+      }
+    });
+  </script>
+  <script src="register.js"></script>
+
+</body>
+</html>
